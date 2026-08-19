@@ -82,7 +82,16 @@ Below is the exhaustive, component-by-component wiring guide for every module an
 | **WS** | **GPIO 19** | `I2S_MIC_WS` |
 | **L/R** | **3V3 Rail** | **Tied directly to VCC / 3.3V** to set Right Channel output |
 
----
+# 📌 MPR121 Touch Controller (I2C)
+
+| Module Pin | Connection | Notes |
+| :--- | :--- | :--- |
+| **VDD** | **3V3 Rail** | 3.3V Logic & Power |
+| **GND** | **GND** | Common System Ground |
+| **SCL** | **GPIO 4** | Dedicated Software I2C Clock |
+| **SDA** | **GPIO 21** | Shared I2C Data Line |
+| **IRQ** | **GPIO 5** | Active-low Touch Interrupt |
+| **ADDR** | **GND** | Sets I2C Address to `0x5A` |
 
 ### 3. Displays
 
@@ -94,7 +103,8 @@ Below is the exhaustive, component-by-component wiring guide for every module an
 | **SCL** | **GPIO 22** | I2C Clock |
 | **SDA** | **GPIO 21** | I2C Data |
 
-#### GC9A01 1.28" Round TFT / ST7735 0.96" TFT (Shared SPI)
+# 📌 GC9A01 1.28" Round TFT / ST7735 0.96" TFT (Shared SPI)
+
 | Module Pin | Connection | Notes |
 | :--- | :--- | :--- |
 | **VCC** | **3V3 Rail** | Display Logic & Power |
@@ -102,11 +112,9 @@ Below is the exhaustive, component-by-component wiring guide for every module an
 | **SCL / SCK**| **GPIO 13** | `TFT_SCLK` (Shared SPI Bus) |
 | **SDA / MOSI**| **GPIO 12** | `TFT_MOSI` (Shared SPI Bus) |
 | **CS** | **GPIO 14** | `TFT_CS` (Chip Select) |
-| **DC / RS** | **GPIO 4** | `TFT_DC` (Data / Command) |
+| **DC / RS** | **GPIO 16** | `TFT_DC` (Data / Command) *(Moved to RX2)* |
 | **RES / RST**| **GPIO 2** | `TFT_RST` (Hardware Reset) |
 | **BLK / LED**| **GPIO 15** | `TFT_BL` (Backlight Control) |
-
----
 
 ### 4. Control & Interface Switches
 
@@ -137,3 +145,4 @@ Below is the exhaustive, component-by-component wiring guide for every module an
 | **Pin 4 (Pole 2 In)** | **GPIO 39** | **ESP32 Sense Pin** *(External 10kΩ pull-up to 3.3V)* |
 | **Pin 5 (Throw 2A)**  | **GND** | Pulls GPIO 39 LOW when MAX mode is active |
 | **Pin 6 (Throw 2B)**  | **NC (Disconnected)** | Allows GPIO 39 to float HIGH (via pull-up) when PCM mode is active |
+
