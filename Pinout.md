@@ -77,6 +77,10 @@ Below is the exhaustive, component-by-component wiring guide for every module an
 | 7 | **DIN** | **GPIO 17** | `I2S_DOUT_PIN` (Shared with MAX98357A) |
 | 25 | **LCK / LRCK** | **GPIO 25** | `I2S_LRC_PIN` (Shared with MAX98357A) |
 | -- | **SCK** | **GND** | System Clock tied to GND for internal PLL generation |
+| -- | **H1L (FORMAT)** | **GND (L)** | Set data format to Standard I2S |
+| -- | **H2L (DEMP)** | **GND (L)** | Turn off De-emphasis filtering |
+| -- | **H3L (XSMT / Mute)** | **3.3V (H)** | Disable soft mute (Unmuted audio output) |
+| -- | **H4L (FMT Select)** | **GND (L)** | Enable normal internal clock operation |
 
 #### INMP441 MEMS Microphone (14mm Circular PCB)
 | Pin # | **Label** | **ESP32 Pin** | Function |
