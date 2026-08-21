@@ -173,3 +173,15 @@ Below is the exhaustive, component-by-component wiring guide for every module an
 | 6 | **VSS** | **GND** | **GND** |
 | 7 | **DAT0** | **MISO** | **GPIO 19** |
 | 8 | **DAT1** | Reserved / NC | Not Connected |
+
+temporairy pinout:
+Pin # | Label | ESP32 Pin | Function
+:-: | :-: | :-: | :---
+1 | **DAT2** | **NC** | Not connected
+2 | **CD/DAT3 (CS)** | **GPIO 5** | SD Chip Select (Dedicated pin)
+3 | **CMD (DI)** | **SDA Header Pin (GPIO 23)** | MOSI / Data In (Shared)
+4 | **VDD** | **VCC Header Pin (3.3V)** | 3.3V Power (MUST BE 3.3V!)
+5 | **CLK (SCLK)** | **SCL Header Pin (GPIO 18)** | SCK / Clock (Shared)
+6 | **VSS** | **GND Header Pin** | Ground
+7 | **DAT0 (DO)** | **GPIO 19 Pin** | MISO / Data Out (Direct to ESP32)
+8 | **DAT1** | **NC** | Not connected
