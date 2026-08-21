@@ -157,3 +157,19 @@ Below is the exhaustive, component-by-component wiring guide for every module an
 | 18 | **Pin 4 (Pole 2 In)** | **GPIO 39** | ESP32 Mode Sense Line *(External 10kΩ pull-up required)* |
 | 2 | **Pin 5 (Throw 2A)** | **GND** | Pulls GPIO 39 LOW when MAX mode is active |
 | -- | **Pin 6 (Throw 2B)** | -- | Disconnected; allows GPIO 39 to float HIGH for PCM mode |
+
+
+#### SD card
+<img width="438" height="488" alt="image" src="https://github.com/user-attachments/assets/c5f898d4-72ad-4e07-9056-e0ad96d515d6" />
+
+#### Direct MicroSD Card Pinout (Front View, Pads Facing You)
+| MicroSD Pad # | **Pad Label** | **SPI Function** | **ESP32 Connection** |
+| :-: | :-: | :-: | :--- |
+| 1 | **DAT2** | Reserved / NC | Not Connected |
+| 2 | **CD/DAT3** | **CS** | **GPIO 5** |
+| 3 | **CMD** | **MOSI** | **GPIO 23** |
+| 4 | **VDD** | **3.3V** | **3.3V ONLY (DO NOT USE 5V!)** |
+| 5 | **CLK** | **SCK** | **GPIO 18** |
+| 6 | **VSS** | **GND** | **GND** |
+| 7 | **DAT0** | **MISO** | **GPIO 19** |
+| 8 | **DAT1** | Reserved / NC | Not Connected |
