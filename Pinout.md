@@ -1,3 +1,39 @@
+v1.1
++-------+-----------+-----------+-----------------------------------------------------------------------------------+
+| Pin # |   Label   | ESP32 Pin | Function                                                                          |
++-------+-----------+-----------+-----------------------------------------------------------------------------------+
+|   1   |    3V3    |    3V3    | 3.3V System Power Rail (Powers Screens, SD, MPR121, Encoder, Mic)                 |
+|   2   |    GND    |    GND    | System Ground Rail                                                                |
+|   3   |    D15    |  GPIO 15  | SPI Screen #2 — Chip Select (TFT2_CS - ST7789)                                    |
+|   4   |    D2     |  GPIO 2   | TFT Displays — Shared Hardware Reset (TFT_RST)                                    |
+|   5   |    D4     |  GPIO 4   | WS28xx LED Strip — Data Line (LED_DATA)                                           |
+|   6   |    RX2    |  GPIO 16  | TFT Displays — Shared Data/Command (TFT_DC)                                       |
+|   7   |    TX2    |  GPIO 17  | MAX98357A DAC — I2S Audio Data Out (I2S_DOUT_PIN)                                 |
+|   8   |    D5     |  GPIO 5   | MPR121 Touch Controller — Active-Low Interrupt (IRQ)                              |
+|   9   |    D18    |  GPIO 18  | Shared SPI Clock (TFT1_SCLK, TFT2_SCLK, SD_CLK)                                   |
+|  10   |    D19    |  GPIO 19  | Shared SPI MISO (SD_MISO=DO)                                                      |
+|  11   |    D21    |  GPIO 21  | Shared I2C Data Line (SDA) — OLED Screen #3 & MPR121                              |
+|  12   |    RX0    |  GPIO 3   | Reserved — USB Serial RX                                                          |
+|  13   |    TX0    |  GPIO 1   | Reserved — USB Serial TX                                                          |
+|  14   |    D22    |  GPIO 22  | Shared I2C Clock Line (SCL) — OLED Screen #3 & MPR121                             |
+|  15   |    D23    |  GPIO 23  | Shared SPI MOSI (TFT1_SDA, TFT2_MOSI, SD_MOSI=DI)                                |
+|  16   |    EN     |    EN     | ESP32 Reset Switch                                                                |
+|  17   |    VP     |  GPIO 36  | General Pushbutton #1 (BTN_1) (Input-only, needs ext. 10kΩ to 3.3V)               |
+|  18   |    VN     |  GPIO 39  | 6-Pin Toggle Switch — DAC Mode Sensing (Input-only, needs ext. 10kΩ to 3.3V)      |
+|  19   |    D34    |  GPIO 34  | Rotary Encoder — Pushbutton (ENC_SW) (Input-only, needs ext. 10kΩ to 3.3V)        |
+|  20   |    D35    |  GPIO 35  | I2S MEMS Mic — Serial Data In (I2S_MIC_SD) (Input-only)                           |
+|  21   |    D32    |  GPIO 32  | Rotary Encoder — Phase A (ENC_A)                                                  |
+|  22   |    D33    |  GPIO 33  | Rotary Encoder — Phase B (ENC_B)                                                  |
+|  23   |    D27    |  GPIO 27  | I2S MEMS Mic — Serial Clock (I2S_MIC_SCK)                                         |
+|  24   |    D26    |  GPIO 26  | MAX98357A DAC — I2S Bit Clock (I2S_BCK_PIN)                                      |
+|  25   |    D25    |  GPIO 25  | MAX98357A DAC — I2S Left/Right Clock (I2S_LRC_PIN)                                |
+|  26   |    D14    |  GPIO 14  | SPI Screen #1 — Chip Select (TFT1_CS - GC9A01)                                    |
+|  27   |    D12    |  GPIO 12  | I2S MEMS Mic — Word Select / L/R Clock (I2S_MIC_WS)                                |
+|  28   |    D13    |  GPIO 13  | SD Card — Chip Select (SD_CS)                                                     |
+|  29   |    GND    |    GND    | System Ground Rail                                                                |
+|  30   |    VIN    |    VIN    | Main 5V Power Rail (Powers MAX98357A Amplifier & WS28xx LEDs)                     |
++-------+-----------+-----------+-----------------------------------------------------------------------------------+
+
 v1
 
 Pin # | Label | ESP32 Pin | Function
