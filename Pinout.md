@@ -11,12 +11,12 @@ Pin # | Label | ESP32 Pin | Function
 7 | **TX2** | **GPIO 17** | **MAX98357A DAC — I2S Audio Data Out (I2S_DOUT_PIN)**
 8 | **D5** | **GPIO 5** | **MPR121 Touch Controller — Active-Low Interrupt (IRQ)**
 9 | **D18** | **GPIO 18** | **Shared SPI Clock (TFT1_SCLK, TFT2_SCLK, SD_CLK)**
-10 | **D19** | **GPIO 19** | **Shared SPI MISO (SD_MISO)**
+10 | **D19** | **GPIO 19** | **Shared SPI MISO (SD_MISO=DO)**
 11 | **D21** | **GPIO 21** | **Shared I2C Data Line (SDA) — OLED Screen #3 & MPR121**
 12 | **RX0** | **GPIO 3** | **Reserved — USB Serial RX**
 13 | **TX0** | **GPIO 1** | **Reserved — USB Serial TX**
 14 | **D22** | **GPIO 22** | **Shared I2C Clock Line (SCL) — OLED Screen #3 & MPR121**
-15 | **D23** | **GPIO 23** | **Shared SPI MOSI (TFT1_MOSI, TFT2_MOSI, SD_MOSI)**
+15 | **D23** | **GPIO 23** | **Shared SPI MOSI (TFT1_SDA, TFT2_MOSI, SD_MOSI=DI)**
 16 | **EN** | **EN** | **ESP32 Reset Switch**
 17 | **VP** | **GPIO 36** | **General Pushbutton #1 (BTN_1) (Input-only, needs ext. 10kΩ to 3.3V)**
 18 | **VN** | **GPIO 39** | **6-Pin Toggle Switch — DAC Mode Sensing (Input-only, needs ext. 10kΩ to 3.3V)**
