@@ -162,26 +162,14 @@ Below is the exhaustive, component-by-component wiring guide for every module an
 #### SD card
 <img width="438" height="488" alt="image" src="https://github.com/user-attachments/assets/c5f898d4-72ad-4e07-9056-e0ad96d515d6" />
 
-#### Direct MicroSD Card Pinout (Front View, Pads Facing You)
-| MicroSD Pad # | **Pad Label** | **SPI Function** | **ESP32 Connection** |
-| :-: | :-: | :-: | :--- |
-| 1 | **DAT2** | Reserved / NC | Not Connected |
-| 2 | **CD/DAT3** | **CS** | **GPIO 5** |
-| 3 | **CMD** | **MOSI** | **GPIO 23** |
-| 4 | **VDD** | **3.3V** | **3.3V ONLY (DO NOT USE 5V!)** |
-| 5 | **CLK** | **SCK** | **GPIO 18** |
-| 6 | **VSS** | **GND** | **GND** |
-| 7 | **DAT0** | **MISO** | **GPIO 19** |
-| 8 | **DAT1** | Reserved / NC | Not Connected |
-
-temporairy pinout:
-Pin # | Label | ESP32 Pin | Function
+Full-Size SD Pin # | SD Card Label | SPI Function | Connection Target
 :-: | :-: | :-: | :---
-1 | **DAT2** | **NC** | Not connected
-2 | **CD/DAT3 (CS)** | **GPIO 5** | SD Chip Select (Dedicated pin)
-3 | **CMD (DI)** | **SDA Header Pin (GPIO 23)** | MOSI / Data In (Shared)
-4 | **VDD** | **VCC Header Pin (3.3V)** | 3.3V Power (MUST BE 3.3V!)
-5 | **CLK (SCLK)** | **SCL Header Pin (GPIO 18)** | SCK / Clock (Shared)
-6 | **VSS** | **GND Header Pin** | Ground
-7 | **DAT0 (DO)** | **GPIO 19 Pin** | MISO / Data Out (Direct to ESP32)
-8 | **DAT1** | **NC** | Not connected
+1 | **CD/DAT3** | **CS** | **GPIO 5** (Dedicated SD CS)
+2 | **CMD** | **DI (MOSI)** | **SDA Header Pin / GPIO 12** (Shared MOSI)
+3 | **VSS1** | **GND** | **GND Header Pin**
+4 | **VDD** | **3.3V** | **3.3V VCC Header Pin (DO NOT USE 5V!)**
+5 | **CLK** | **SCLK** | **SCL Header Pin / GPIO 13** (Shared SCK)
+6 | **VSS2** | **GND** | **GND Header Pin**
+7 | **DAT0** | **DO (MISO)** | **GPIO 4 Pin** (Dedicated MISO)
+8 | **DAT1** | **NC** | Not Connected
+9 | **DAT2** | **NC** | Not Connected
