@@ -1,3 +1,43 @@
+v1
+
+Pin # | Label | ESP32 Pin | Function
+:-: | :-: | :-: | :---
+1 | **3V3** | **3V3** | System 3.3V Power Rail
+2 | **GND** | **GND** | System Ground Rail
+3 | **D15** | **GPIO 15** | **SPI Device #3 — Chip Select (DIGIPOT_CS)**
+4 | **D2** | **GPIO 2** | TFT Displays — Hardware Reset (TFT_RST)
+5 | **D4** | **GPIO 4** | MPR121 Touch Controller — Software I2C Clock (SCL)
+6 | **RX2** | **GPIO 16** | TFT Displays — Data/Command (TFT_DC)
+7 | **TX2** | **GPIO 17** | DACs — I2S Data Out (I2S_DOUT_PIN)
+8 | **D5** | **GPIO 5** | MPR121 Touch Controller — Active-Low Interrupt (IRQ)
+9 | **D18** | **GPIO 18** | **Shared SPI Clock (TFT, SD, DIGIPOT SCLK)**
+10 | **D19** | **GPIO 19** | **Shared SPI MISO (SD_MISO / DIGIPOT_MISO)**
+11 | **D21** | **GPIO 21** | Shared I2C Data Line — OLED & MPR121 (SDA)
+12 | **RX0** | **GPIO 3** | Reserved (USB Serial RX)
+13 | **TX0** | **GPIO 1** | Reserved (USB Serial TX)
+14 | **D22** | **GPIO 22** | OLED Display — I2C Clock (SCL)
+15 | **D23** | **GPIO 23** | **Shared SPI MOSI (TFT, SD, DIGIPOT MOSI)**
+16 | **EN** | **EN** | ESP32 Reset Switch
+17 | **VP** | **GPIO 36** | Encoder #2 — Push Button (SW2) (External 10kΩ pull-up)
+18 | **VN** | **GPIO 39** | 6-Pin Toggle Switch — DAC Mode Sensing (External 10kΩ pull-up)
+19 | **D34** | **GPIO 34** | Encoder #2 — Phase A (ENC2_A) (External 10kΩ pull-up)
+20 | **D35** | **GPIO 35** | Encoder #2 — Phase B (ENC2_B) (External 10kΩ pull-up)
+21 | **D32** | **GPIO 32** | Encoder #1 — Phase A (ENC1_A)
+22 | **D33** | **GPIO 33** | Encoder #1 — Phase B (ENC1_B)
+23 | **D27** | **GPIO 27** | **General Pushbutton #1 (BTN_1)**
+24 | **D26** | **GPIO 26** | DACs — I2S Bit Clock (I2S_BCK_PIN)
+25 | **D25** | **GPIO 25** | DACs — I2S Left/Right Clock (I2S_LRC_PIN)
+26 | **D14** | **GPIO 14** | **SPI Device #1 — TFT Display Chip Select (TFT_CS)**
+27 | **D12** | **GPIO 12** | Encoder #1 — Push Button (ENC1_SW)
+28 | **D13** | **GPIO 13** | **SPI Device #2 — SD Card Chip Select (SD_CS)**
+29 | **GND** | **GND** | System Ground Rail
+30 | **VIN** | **VIN** | Main 5V Power Input Rail (Powers WS2812 LEDs & DACs)
+
+
+
+
+V0
+
 # 📌 System Pinout Mapping
 
 Below is the complete hardware pin allocation for the **30-pin ESP32 DevKit v1**. 
@@ -173,3 +213,4 @@ Full-Size SD Pin # | SD Card Label | SPI Function | Connection Target
 7 | **DAT0** | **DO (MISO)** | **GPIO 4 Pin** (Dedicated MISO)
 8 | **DAT1** | **NC** | Not Connected
 9 | **DAT2** | **NC** | Not Connected
+
