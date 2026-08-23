@@ -15,7 +15,7 @@ flash and are not available for project wiring.
 | 5 | **D4** | **GPIO 4** | **INMP441 I2S word select/LRCLK; reserved exclusively for microphone I2S** |
 | 6 | **RX2** | **GPIO 16** | **Shared TFT data/command line; available on WROOM without PSRAM** |
 | 7 | **TX2** | **GPIO 17** | **MAX98357A I2S audio data out** |
-| 8 | **D5** | **GPIO 5** | **MPR121 active-low interrupt; boot-strapping pin** |
+| 8 | **D5** | **GPIO 5** | **MPR121 active-low interrupt; boot-strapping pin (IRQ)** |
 | 9 | **D18** | **GPIO 18** | **Shared SPI clock for GC9A01A, TFT2, and SD card** |
 | 10 | **D19** | **GPIO 19** | **Shared SPI MISO; SD card data out** |
 | 11 | **D21** | **GPIO 21** | **Shared I2C SDA for SSD1306 OLED and MPR121** |
