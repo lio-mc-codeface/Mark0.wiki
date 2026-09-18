@@ -13,3 +13,7 @@ Code (specific to the board)
 As the microphone L/R pin now has 3v3 on it instead of GND it chages the code from:
 .channel_format = I2S_CHANNEL_FMT_ONLY_RIGHT, //mems mice has 3v3 on pin l/r AND I2S_CHANNEL_FMT_RIGHT_LEFT WORKED WITH THAT
 
+I havent tested the recording so that needs checkign with the coment above. as it is stil set to only right.
+
+I did see aal screens work 0nce after soldering the ground pin of the switch to the ground of the st77xx screen as there was high omaage between those. I also soldered the changes noted abouty the hardware above. The sound worked the max outputed normal sound when the swich was turned on, asin in the down position, see pcb layout. Lio 18-9-2026
+
